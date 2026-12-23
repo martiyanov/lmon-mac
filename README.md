@@ -55,8 +55,8 @@ The macOS layout follows the lmon concept, not a dashboard:
 ## Known limits / next steps
 
 - this is an MVP, not yet notarised or distributed;
-- Mac App Store release is on the lmon backlog; lmon is now bundled, and the remaining main prerequisite is a sandbox audit;
-- `lmon-mac` has no repository remote yet;
+- release order: first a GitHub Release (repository remote not created yet), then Mac App Store after the sandbox audit;
+- the local build is ad-hoc signed; a downloaded GitHub Release will need a Gatekeeper note until Developer ID notarization is added;
 - only Esc and mouse are wired in the popup; keyboard row navigation is not implemented;
 - the display supports one display's menu bar; multi-display and menu-bar overflow behaviour are untested;
 - future: macOS bundle icon, notarisation, release packaging, and the Windows tray/taskbar version.
