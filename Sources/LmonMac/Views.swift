@@ -21,15 +21,37 @@ struct GaugeLabelView: View {
     @ObservedObject var store: MonitorStore
 
     var body: some View {
-        HStack(spacing: 4) {
-            ForEach(store.barMetrics) { metric in
-                GaugeView(metric: metric)
+        Image(nsImage: GaugeLabelView.statusImage(store.barMetrics))
+            .interpolation(.none)
+            .renderingMode(.original)
+            .fixedSize()
+            .help(store.tooltip)
+            .accessibilityLabel(Text(store.tooltip))
+    }
+
+    private static func statusImage(_ metrics: [LmonMetric]) -> NSImage {
+        let segmentWidth: CGFloat = 5
+        let segmentHeight: CGFloat = 3
+        let segmentGap: CGFloat = 1.5
+        let groupGap: CGFloat = 4
+        let width = max(1, CGFloat(metrics.count) * segmentWidth + CGFloat(max(0, metrics.count - 1)) * groupGap)
+        let height: CGFloat = 20
+        let image = NSImage(size: NSSize(width: width, height: height))
+        image.lockFocus()
+        defer { image.unlockFocus() }
+        image.isTemplate = false
+        for (i, metric) in metrics.enumerated() {
+            let x = CGFloat(i) * (segmentWidth + groupGap)
+            let filled = metric.filledSegments5
+            for j in 0..<5 {
+                let y = CGFloat(j) * (segmentHeight + segmentGap)
+                let rect = NSRect(x: x, y: y, width: segmentWidth, height: segmentHeight)
+                let color = j < filled ? metric.nsStateColor : NSColor.labelColor.withAlphaComponent(0.22)
+                color.setFill()
+                NSBezierPath(roundedRect: rect, xRadius: 1, yRadius: 1).fill()
             }
         }
-        .padding(.horizontal, 1)
-        .fixedSize()
-        .help(store.tooltip)
-        .accessibilityLabel(Text(store.tooltip))
+        return image
     }
 }
 

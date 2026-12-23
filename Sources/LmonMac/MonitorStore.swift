@@ -139,6 +139,10 @@ final class MonitorStore: ObservableObject {
     private static func findLmon() -> URL? {
         let env = ProcessInfo.processInfo.environment
         var candidates: [String] = []
+        if let bundled = Bundle.main.url(forResource: "lmon", withExtension: nil),
+           FileManager.default.isExecutableFile(atPath: bundled.path) {
+            candidates.append(bundled.path)
+        }
         if let custom = env["LMON_BIN"], !custom.isEmpty { candidates.append(custom) }
         candidates += ["/opt/homebrew/bin/lmon", "/usr/local/bin/lmon", "/usr/bin/lmon"]
         let home = FileManager.default.homeDirectoryForCurrentUser.path
@@ -151,6 +155,7 @@ final class MonitorStore: ObservableObject {
 
     private static func readSnapshot(cols: String) -> ReadResult {
         guard let executable = findLmon() else { return .missing }
+        NSLog("[lmon] sampling with %@", executable.path)
         let process = Process()
         process.executableURL = executable
         process.arguments = ["--once", "--json", "--no-hints", "--cols", cols]

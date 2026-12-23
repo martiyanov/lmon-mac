@@ -11,6 +11,7 @@ It reads `lmon --once --json` and shows the same quiet, five-segment gauges in t
 ## What works
 
 - menu-bar gauges for any number of lmon columns from `items` (default `CM`: CPU + memory);
+- **lmon 1.57.3 is bundled inside the app** as a universal arm64 + x86_64 helper — no separate Homebrew/CLI install is needed;
 - **one** hit target and **one** hover tooltip for the entire group: `CPU: 34% (ok) · MEM: 71% (ok) — click for details`;
 - click opens a single-column mini-lmon popup: colour → shape (eight segments) → digits;
 - all eight standard metrics by default (`cols = NGCLMTUS`): NET, GTW, CPU, RUN, MEM, C°, DSK, SWP;
@@ -28,10 +29,8 @@ It reads `lmon --once --json` and shows the same quiet, five-segment gauges in t
 ## Requirements
 
 - macOS 14 or newer.
-- [lmon](https://github.com/martiyanov/lmon) **1.57.3 or newer** installed and working:
-  - the app looks for `lmon` in `LMON_BIN`, `/opt/homebrew/bin`, `/usr/local/bin`, `/usr/bin`, and `~/.local/bin`;
-  - Homebrew: `brew install martiyanov/tap/lmon`;
-  - the same `--once --json --cols` contract as the Omarchy plugin is used.
+- No separate [lmon](https://github.com/martiyanov/lmon) install is needed: the app bundle contains lmon 1.57.3 in `Contents/Resources/lmon` (universal arm64 + x86_64).
+- The app prefers the bundled helper. For development (`swift run`) it falls back to `LMON_BIN`, `/opt/homebrew/bin`, `/usr/local/bin`, `/usr/bin`, and `~/.local/bin`. The same `--once --json --cols` contract as the Omarchy plugin is used.
 
 ## Build and run
 
@@ -40,7 +39,7 @@ It reads `lmon --once --json` and shows the same quiet, five-segment gauges in t
 open dist/lmon.app
 ```
 
-`build-app.sh` runs `swift build -c release`, builds `dist/lmon.app` with the accessory-app plist, and ad-hoc signs it. For development you can run `swift run LmonMac` directly.
+`build-app.sh` runs `Scripts/fetch-lmon.sh` (downloads the official lmon v1.57.3 darwin archives and verifies their SHA-256 checksums), runs `swift build -c release`, joins both architectures with `lipo` into `Contents/Resources/lmon`, builds `dist/lmon.app` with the accessory-app plist, and ad-hoc signs it. For development you can run `swift run LmonMac` directly (it needs `lmon` on PATH in that case).
 
 The app reads `--once --json --no-hints --cols <items + cols>` every 5 seconds by default. A valid JSON body is accepted even when lmon exits non-zero because of warnings/criticals.
 
@@ -56,7 +55,7 @@ The macOS layout follows the lmon concept, not a dashboard:
 ## Known limits / next steps
 
 - this is an MVP, not yet notarised or distributed;
-- Mac App Store release is on the lmon backlog; the main prerequisite is a sandbox audit and bundling lmon inside the app;
+- Mac App Store release is on the lmon backlog; lmon is now bundled, and the remaining main prerequisite is a sandbox audit;
 - `lmon-mac` has no repository remote yet;
 - only Esc and mouse are wired in the popup; keyboard row navigation is not implemented;
 - the display supports one display's menu bar; multi-display and menu-bar overflow behaviour are untested;

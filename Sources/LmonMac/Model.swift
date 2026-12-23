@@ -1,5 +1,6 @@
 import Foundation
 import SwiftUI
+import AppKit
 
 struct LmonMetric: Identifiable, Decodable {
     let id: String
@@ -68,4 +69,16 @@ struct LmonSnapshot: Decodable {
 
 func tokens(_ raw: String) -> [String] {
     raw.uppercased().filter { $0.isLetter || $0.isNumber }.map(String.init)
+}
+
+
+extension LmonMetric {
+    var nsStateColor: NSColor {
+        if normalizedState == "critical" || normalizedState == "no_reply" { return .systemRed }
+        if normalizedState == "warning" { return .systemYellow }
+        if normalizedState == "no_sensor" || normalizedState == "blank" { return .tertiaryLabelColor }
+        return .systemGreen
+    }
+
+    var filledSegments5: Int { max(0, min(5, Int((fraction * 5).rounded()))) }
 }
