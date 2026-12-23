@@ -56,6 +56,7 @@ The macOS layout follows the lmon concept, not a dashboard:
 ## Known limits / next steps
 
 - this is an MVP, not yet notarised or distributed;
+- Mac App Store release is on the lmon backlog; the main prerequisite is a sandbox audit and bundling lmon inside the app;
 - `lmon-mac` has no repository remote yet;
 - only Esc and mouse are wired in the popup; keyboard row navigation is not implemented;
 - the display supports one display's menu bar; multi-display and menu-bar overflow behaviour are untested;
