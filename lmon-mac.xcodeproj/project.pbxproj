@@ -1,0 +1,379 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		22D3C51D29B602E77A9C6F70 /* LICENSE in Resources */ = {isa = PBXBuildFile; fileRef = 2AFE2BE47B4F7C600EB80054 /* LICENSE */; };
+		3899E0352D7C80AC0F38F2C5 /* Model.swift in Sources */ = {isa = PBXBuildFile; fileRef = AC25D1E974F1A0CB688720FF /* Model.swift */; };
+		99A6E0DAB9883D4D0A67E0FB /* AppIcon.icns in Resources */ = {isa = PBXBuildFile; fileRef = EFF13FC776C6181811713B39 /* AppIcon.icns */; };
+		BEF05CEB20A3B211F0453B0E /* MonitorStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 144BEC024DB49F0A436CDF7D /* MonitorStore.swift */; };
+		CE48EB25EBD279D2D6D4CA94 /* lmon.app in Resources */ = {isa = PBXBuildFile; fileRef = 4F3C475E4DAA3B9D52C99BF7 /* lmon.app */; };
+		D002A898EE91802FA23FDAE1 /* Views.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4CC0D4E55BE5F7FFE9CB6ED7 /* Views.swift */; };
+		F8E1C8531EF96E23066F329D /* LmonMacApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = EB6D45561158C87A82FD731D /* LmonMacApp.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		1284DCAAE356D9683EE47155 /* lmon.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = lmon.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		144BEC024DB49F0A436CDF7D /* MonitorStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MonitorStore.swift; sourceTree = "<group>"; };
+		2AFE2BE47B4F7C600EB80054 /* LICENSE */ = {isa = PBXFileReference; path = LICENSE; sourceTree = "<group>"; };
+		4CC0D4E55BE5F7FFE9CB6ED7 /* Views.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Views.swift; sourceTree = "<group>"; };
+		4F3C475E4DAA3B9D52C99BF7 /* lmon.app */ = {isa = PBXFileReference; lastKnownFileType = folder; name = lmon.app; path = AppStore/Resources/lmon.app; sourceTree = SOURCE_ROOT; };
+		AC25D1E974F1A0CB688720FF /* Model.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Model.swift; sourceTree = "<group>"; };
+		EB6D45561158C87A82FD731D /* LmonMacApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LmonMacApp.swift; sourceTree = "<group>"; };
+		EFF13FC776C6181811713B39 /* AppIcon.icns */ = {isa = PBXFileReference; lastKnownFileType = image.icns; path = AppIcon.icns; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXGroup section */
+		4EABB6CEC6C10FD71F55DDCD /* Sources */ = {
+			isa = PBXGroup;
+			children = (
+				A1467D11EEF05E13C1F03DA1 /* LmonMac */,
+			);
+			path = Sources;
+			sourceTree = "<group>";
+		};
+		6E6AA3BD4D47A6D3BDE72E6F = {
+			isa = PBXGroup;
+			children = (
+				AC4D41108B73108F4D9CE0AE /* AppStore */,
+				C64F36E1B93D0DAFEB81098D /* Assets */,
+				4EABB6CEC6C10FD71F55DDCD /* Sources */,
+				A286BA69FF62434A7CBCC68A /* ThirdParty */,
+				7C3D1FB827E129C9B2A410DB /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		7C3D1FB827E129C9B2A410DB /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				1284DCAAE356D9683EE47155 /* lmon.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		8F3F08FAB4E3BB1B45B6D6D4 /* lmon-v1.57.3 */ = {
+			isa = PBXGroup;
+			children = (
+				2AFE2BE47B4F7C600EB80054 /* LICENSE */,
+			);
+			path = "lmon-v1.57.3";
+			sourceTree = "<group>";
+		};
+		A1467D11EEF05E13C1F03DA1 /* LmonMac */ = {
+			isa = PBXGroup;
+			children = (
+				EB6D45561158C87A82FD731D /* LmonMacApp.swift */,
+				AC25D1E974F1A0CB688720FF /* Model.swift */,
+				144BEC024DB49F0A436CDF7D /* MonitorStore.swift */,
+				4CC0D4E55BE5F7FFE9CB6ED7 /* Views.swift */,
+			);
+			path = LmonMac;
+			sourceTree = "<group>";
+		};
+		A286BA69FF62434A7CBCC68A /* ThirdParty */ = {
+			isa = PBXGroup;
+			children = (
+				8F3F08FAB4E3BB1B45B6D6D4 /* lmon-v1.57.3 */,
+			);
+			path = ThirdParty;
+			sourceTree = "<group>";
+		};
+		AC4D41108B73108F4D9CE0AE /* AppStore */ = {
+			isa = PBXGroup;
+			children = (
+				B18E8EDBC1FCDC9AD2693CE2 /* Resources */,
+			);
+			path = AppStore;
+			sourceTree = "<group>";
+		};
+		B18E8EDBC1FCDC9AD2693CE2 /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				4F3C475E4DAA3B9D52C99BF7 /* lmon.app */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+		C64F36E1B93D0DAFEB81098D /* Assets */ = {
+			isa = PBXGroup;
+			children = (
+				EFF13FC776C6181811713B39 /* AppIcon.icns */,
+			);
+			path = Assets;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		2A809CFCFF03A16616C10742 /* lmon */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 22B2468E86C32E703E79FE38 /* Build configuration list for PBXNativeTarget "lmon" */;
+			buildPhases = (
+				FF4114146930A821CA313882 /* Sources */,
+				3B87F2E284AEC951898A974F /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = lmon;
+			packageProductDependencies = (
+			);
+			productName = lmon;
+			productReference = 1284DCAAE356D9683EE47155 /* lmon.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		86C82C5675B1E19FCE6AE49D /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1600;
+				TargetAttributes = {
+					2A809CFCFF03A16616C10742 = {
+						DevelopmentTeam = 6Y45Y9RF9M;
+						ProvisioningStyle = Automatic;
+					};
+				};
+			};
+			buildConfigurationList = C77DC60AA6A51E1831253DC5 /* Build configuration list for PBXProject "lmon-mac" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = 6E6AA3BD4D47A6D3BDE72E6F;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 7C3D1FB827E129C9B2A410DB /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				2A809CFCFF03A16616C10742 /* lmon */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		3B87F2E284AEC951898A974F /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				99A6E0DAB9883D4D0A67E0FB /* AppIcon.icns in Resources */,
+				22D3C51D29B602E77A9C6F70 /* LICENSE in Resources */,
+				CE48EB25EBD279D2D6D4CA94 /* lmon.app in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		FF4114146930A821CA313882 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				F8E1C8531EF96E23066F329D /* LmonMacApp.swift in Sources */,
+				3899E0352D7C80AC0F38F2C5 /* Model.swift in Sources */,
+				BEF05CEB20A3B211F0453B0E /* MonitorStore.swift in Sources */,
+				D002A898EE91802FA23FDAE1 /* Views.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		09D41EDF0721F38BA6D64E47 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = 6Y45Y9RF9M;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = macosx;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		0ECC2E8DF2CBF17E34829B1D /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = 6Y45Y9RF9M;
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = macosx;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		23E68FF79872F7634F487BAF /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = "";
+				CODE_SIGN_ENTITLEMENTS = "AppStore/lmon-mac.entitlements";
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_HARDENED_RUNTIME = YES;
+				INFOPLIST_FILE = AppStore/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MARKETING_VERSION = 0.1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.martiyanov.lmon;
+				PRODUCT_NAME = lmon;
+				SDKROOT = macosx;
+			};
+			name = Release;
+		};
+		C891C650829C2CABD8428E56 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = "";
+				CODE_SIGN_ENTITLEMENTS = "AppStore/lmon-mac.entitlements";
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_HARDENED_RUNTIME = YES;
+				INFOPLIST_FILE = AppStore/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MARKETING_VERSION = 0.1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.martiyanov.lmon;
+				PRODUCT_NAME = lmon;
+				SDKROOT = macosx;
+			};
+			name = Debug;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		22B2468E86C32E703E79FE38 /* Build configuration list for PBXNativeTarget "lmon" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				C891C650829C2CABD8428E56 /* Debug */,
+				23E68FF79872F7634F487BAF /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		C77DC60AA6A51E1831253DC5 /* Build configuration list for PBXProject "lmon-mac" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				09D41EDF0721F38BA6D64E47 /* Debug */,
+				0ECC2E8DF2CBF17E34829B1D /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 86C82C5675B1E19FCE6AE49D /* Project object */;
+}

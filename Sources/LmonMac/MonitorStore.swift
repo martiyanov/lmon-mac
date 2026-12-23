@@ -24,7 +24,10 @@ final class MonitorStore: ObservableObject {
 
     init() {
         items = defaults.string(forKey: "lmon.items") ?? "CM"
-        columns = defaults.string(forKey: "lmon.columns") ?? "NGCLMTUS"
+        // CPU temperature needs SMC; App Sandbox blocks it, so leave it out
+        // of the default column set in the Mac App Store build.
+        let sandboxed = ProcessInfo.processInfo.environment["APP_SANDBOX_CONTAINER_ID"] != nil
+        columns = defaults.string(forKey: "lmon.columns") ?? (sandboxed ? "NGCLMUS" : "NGCLMTUS")
         let savedInterval = defaults.integer(forKey: "lmon.interval")
         interval = savedInterval > 0 ? max(1, min(60, savedInterval)) : 5
         schedule()
@@ -139,6 +142,10 @@ final class MonitorStore: ObservableObject {
     private static func findLmon() -> URL? {
         let env = ProcessInfo.processInfo.environment
         var candidates: [String] = []
+        if let helper = Bundle.main.url(forResource: "lmon", withExtension: "app") {
+            let helperExe = helper.appendingPathComponent("Contents/MacOS/lmon").path
+            if FileManager.default.isExecutableFile(atPath: helperExe) { candidates.append(helperExe) }
+        }
         if let bundled = Bundle.main.url(forResource: "lmon", withExtension: nil),
            FileManager.default.isExecutableFile(atPath: bundled.path) {
             candidates.append(bundled.path)
@@ -158,7 +165,12 @@ final class MonitorStore: ObservableObject {
         NSLog("[lmon] sampling with %@", executable.path)
         let process = Process()
         process.executableURL = executable
-        process.arguments = ["--once", "--json", "--no-hints", "--cols", cols]
+        process.arguments = ["--once", "--json", "--no-hints", "--no-config", "--cols", cols]
+        var env = ProcessInfo.processInfo.environment
+        if let resources = Bundle.main.resourceURL {
+            env["PATH"] = resources.path + ":" + (env["PATH"] ?? "/usr/bin:/bin:/usr/sbin:/sbin")
+        }
+        process.environment = env
         let out = Pipe()
         let err = Pipe()
         process.standardOutput = out

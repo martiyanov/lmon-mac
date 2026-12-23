@@ -13,6 +13,7 @@ First public macOS release.
 - warnings / critical summary, no-sensor and no-reply handling;
 - `Esc` closes the popup; Settings has a Quit button;
 - `lmon →` opens the full TUI in Terminal;
-- app icon; no Dock icon.
+- app icon; no Dock icon;
+- **Mac App Store:** 0.1.0 build 1 submitted for review on 23 Dec 2026 (App Store ID 6851254412, Waiting for Review). App Store build uses App Sandbox + nested `lmon.app` helper; default `columns` omit C° because AppleSMC is blocked in the sandbox.
 
 Known limits: ad-hoc signed (not notarised yet), so Gatekeeper needs a right-click → Open note; keyboard row navigation and multi-display layout are not tested. Mac App Store steps and the Windows version remain in the lmon backlog.

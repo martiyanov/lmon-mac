@@ -4,7 +4,7 @@ A minimal macOS menu-bar companion for [lmon](https://github.com/martiyanov/lmon
 
 It reads `lmon --once --json` and shows the same quiet, five-segment gauges in the menu bar. The whole first-glance surface is one menu-bar item: hover it for one tooltip with every displayed indicator, click it for a compact, colour-first mini-lmon popup.
 
-**Status: v0.1.0 — first public release.** Tested on macOS 27.3 (arm64) with Swift 6.4.4. Deployment target is macOS 14. Universal arm64 + x86_64.
+**Status: v0.1.0 — first public release.** The same 0.1.0 build was submitted to the Mac App Store for review on 23 December 2026 (App Store ID 6851254412; Waiting for Review). Tested on macOS 27.3 (arm64) with Swift 6.4.4. Deployment target is macOS 14. Universal arm64 + x86_64.
 
 ![lmon menu-bar popup](docs/popup.png)
 
@@ -36,7 +36,9 @@ It reads `lmon --once --json` and shows the same quiet, five-segment gauges in t
 
 Download `lmon-0.1.0-macOS-universal.zip` from [Releases](https://github.com/martiyanov/lmon-mac/releases), unzip it, drag `lmon.app` to `/Applications`, and open it. lmon appears in the menu bar: hover for one tooltip with all displayed metrics, click for the mini-lmon popup.
 
-The v0.1.0 build is **ad-hoc signed and not notarised**. On first launch Gatekeeper may block it: right-click `lmon.app` → **Open** → **Open** (on newer macOS: System Settings → Privacy & Security → **Open Anyway**). Do not disable Gatekeeper globally. App Store distribution is a later milestone in the lmon backlog.
+The GitHub v0.1.0 build is **ad-hoc signed and not notarised**. On first launch Gatekeeper may block it: right-click `lmon.app` → **Open** → **Open** (on newer macOS: System Settings → Privacy & Security → **Open Anyway**). Do not disable Gatekeeper globally.
+
+The Mac App Store version was submitted for review on 23 Dec 2026 (Waiting for Review). See [AppStore/README.md](AppStore/README.md) for the sandbox build: app-sandbox + network.client/server, a nested helper app (`com.martiyanov.lmon.helper`), no CPU-temperature column in the default App Store columns because AppleSMC is blocked in the sandbox.
 
 ## Build and run
 
@@ -64,7 +66,7 @@ The macOS layout follows the lmon concept, not a dashboard:
 
 - this is an early public release (v0.1.0), ad-hoc signed and not notarised;
 - the v0.1.0 GitHub Release needs a Gatekeeper note until Developer ID notarization is added;
-- Mac App Store release comes later, after the sandbox audit and Developer Program;
+- Mac App Store version 0.1.0 is Waiting for Review (submitted 23 Dec 2026); the App Store build runs sandboxed and omits C° by default;
 - only Esc and mouse are wired in the popup; keyboard row navigation is not implemented;
 - the display supports one display's menu bar; multi-display and menu-bar overflow behaviour are untested;
-- future: notarisation and the Windows tray/taskbar version (after the macOS release).
+- future: Developer ID notarisation and the Microsoft Store version (later).
