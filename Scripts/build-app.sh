@@ -9,7 +9,7 @@ rm -rf "$APP"
 mkdir -p "$APP/Contents/MacOS" "$APP/Contents/Resources"
 lipo -create .build/arm64/out/Products/Release/LmonMac .build/x86_64/out/Products/Release/LmonMac -output "$APP/Contents/MacOS/LmonMac"
 chmod 755 "$APP/Contents/MacOS/LmonMac"
-VENDOR="ThirdParty/lmon-v1.57.3"
+VENDOR="ThirdParty/lmon-v1.57.4"
 lipo -create "$VENDOR/lmon_darwin_arm64/lmon" "$VENDOR/lmon_darwin_amd64/lmon" -output "$APP/Contents/Resources/lmon"
 chmod 755 "$APP/Contents/Resources/lmon"
 cp "$VENDOR/lmon_darwin_arm64/LICENSE" "$APP/Contents/Resources/LICENSE-lmon.txt"
@@ -23,8 +23,8 @@ cat > "$APP/Contents/Info.plist" <<'PLIST'
 <key>CFBundleExecutable</key><string>LmonMac</string>
 <key>CFBundleIdentifier</key><string>com.martiyanov.lmon</string>
 <key>CFBundlePackageType</key><string>APPL</string>
-<key>CFBundleShortVersionString</key><string>0.1.0</string>
-<key>CFBundleVersion</key><string>1</string>
+<key>CFBundleShortVersionString</key><string>0.2.0</string>
+<key>CFBundleVersion</key><string>3</string>
 <key>CFBundleIconFile</key><string>AppIcon</string>
 <key>CFBundleInfoDictionaryVersion</key><string>6.0</string>
 <key>LSMinimumSystemVersion</key><string>14.0</string>

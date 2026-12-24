@@ -1,7 +1,7 @@
 #!/bin/sh
 set -eu
 cd "$(dirname "$0")/.."
-VERSION="v1.57.3"
+VERSION="v1.57.4"
 DIR="ThirdParty/lmon-$VERSION"
 BASE="https://github.com/martiyanov/lmon/releases/download/$VERSION"
 mkdir -p "$DIR"

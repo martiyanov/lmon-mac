@@ -7,8 +7,8 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
-		22D3C51D29B602E77A9C6F70 /* LICENSE in Resources */ = {isa = PBXBuildFile; fileRef = 2AFE2BE47B4F7C600EB80054 /* LICENSE */; };
 		3899E0352D7C80AC0F38F2C5 /* Model.swift in Sources */ = {isa = PBXBuildFile; fileRef = AC25D1E974F1A0CB688720FF /* Model.swift */; };
+		545A618D54079840CD9D623D /* LICENSE in Resources */ = {isa = PBXBuildFile; fileRef = F39DCBD326EDAC8CF68EEBF9 /* LICENSE */; };
 		99A6E0DAB9883D4D0A67E0FB /* AppIcon.icns in Resources */ = {isa = PBXBuildFile; fileRef = EFF13FC776C6181811713B39 /* AppIcon.icns */; };
 		BEF05CEB20A3B211F0453B0E /* MonitorStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 144BEC024DB49F0A436CDF7D /* MonitorStore.swift */; };
 		CE48EB25EBD279D2D6D4CA94 /* lmon.app in Resources */ = {isa = PBXBuildFile; fileRef = 4F3C475E4DAA3B9D52C99BF7 /* lmon.app */; };
@@ -19,15 +19,23 @@
 /* Begin PBXFileReference section */
 		1284DCAAE356D9683EE47155 /* lmon.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = lmon.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		144BEC024DB49F0A436CDF7D /* MonitorStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MonitorStore.swift; sourceTree = "<group>"; };
-		2AFE2BE47B4F7C600EB80054 /* LICENSE */ = {isa = PBXFileReference; path = LICENSE; sourceTree = "<group>"; };
 		4CC0D4E55BE5F7FFE9CB6ED7 /* Views.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Views.swift; sourceTree = "<group>"; };
 		4F3C475E4DAA3B9D52C99BF7 /* lmon.app */ = {isa = PBXFileReference; lastKnownFileType = folder; name = lmon.app; path = AppStore/Resources/lmon.app; sourceTree = SOURCE_ROOT; };
 		AC25D1E974F1A0CB688720FF /* Model.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Model.swift; sourceTree = "<group>"; };
 		EB6D45561158C87A82FD731D /* LmonMacApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LmonMacApp.swift; sourceTree = "<group>"; };
 		EFF13FC776C6181811713B39 /* AppIcon.icns */ = {isa = PBXFileReference; lastKnownFileType = image.icns; path = AppIcon.icns; sourceTree = "<group>"; };
+		F39DCBD326EDAC8CF68EEBF9 /* LICENSE */ = {isa = PBXFileReference; path = LICENSE; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXGroup section */
+		44849D23647E6BAD31713966 /* lmon-v1.57.4 */ = {
+			isa = PBXGroup;
+			children = (
+				82FC3C01D5141CB2095420BA /* lmon_darwin_arm64 */,
+			);
+			path = "lmon-v1.57.4";
+			sourceTree = "<group>";
+		};
 		4EABB6CEC6C10FD71F55DDCD /* Sources */ = {
 			isa = PBXGroup;
 			children = (
@@ -55,12 +63,12 @@
 			name = Products;
 			sourceTree = "<group>";
 		};
-		8F3F08FAB4E3BB1B45B6D6D4 /* lmon-v1.57.3 */ = {
+		82FC3C01D5141CB2095420BA /* lmon_darwin_arm64 */ = {
 			isa = PBXGroup;
 			children = (
-				2AFE2BE47B4F7C600EB80054 /* LICENSE */,
+				F39DCBD326EDAC8CF68EEBF9 /* LICENSE */,
 			);
-			path = "lmon-v1.57.3";
+			path = lmon_darwin_arm64;
 			sourceTree = "<group>";
 		};
 		A1467D11EEF05E13C1F03DA1 /* LmonMac */ = {
@@ -77,7 +85,7 @@
 		A286BA69FF62434A7CBCC68A /* ThirdParty */ = {
 			isa = PBXGroup;
 			children = (
-				8F3F08FAB4E3BB1B45B6D6D4 /* lmon-v1.57.3 */,
+				44849D23647E6BAD31713966 /* lmon-v1.57.4 */,
 			);
 			path = ThirdParty;
 			sourceTree = "<group>";
@@ -167,7 +175,7 @@
 			buildActionMask = 2147483647;
 			files = (
 				99A6E0DAB9883D4D0A67E0FB /* AppIcon.icns in Resources */,
-				22D3C51D29B602E77A9C6F70 /* LICENSE in Resources */,
+				545A618D54079840CD9D623D /* LICENSE in Resources */,
 				CE48EB25EBD279D2D6D4CA94 /* lmon.app in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
@@ -318,14 +326,14 @@
 				ASSETCATALOG_COMPILER_APPICON_NAME = "";
 				CODE_SIGN_ENTITLEMENTS = "AppStore/lmon-mac.entitlements";
 				COMBINE_HIDPI_IMAGES = YES;
-				CURRENT_PROJECT_VERSION = 1;
+				CURRENT_PROJECT_VERSION = 3;
 				ENABLE_HARDENED_RUNTIME = YES;
 				INFOPLIST_FILE = AppStore/Info.plist;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/../Frameworks",
 				);
-				MARKETING_VERSION = 0.1.0;
+				MARKETING_VERSION = 0.2.0;
 				PRODUCT_BUNDLE_IDENTIFIER = com.martiyanov.lmon;
 				PRODUCT_NAME = lmon;
 				SDKROOT = macosx;
@@ -338,14 +346,14 @@
 				ASSETCATALOG_COMPILER_APPICON_NAME = "";
 				CODE_SIGN_ENTITLEMENTS = "AppStore/lmon-mac.entitlements";
 				COMBINE_HIDPI_IMAGES = YES;
-				CURRENT_PROJECT_VERSION = 1;
+				CURRENT_PROJECT_VERSION = 3;
 				ENABLE_HARDENED_RUNTIME = YES;
 				INFOPLIST_FILE = AppStore/Info.plist;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/../Frameworks",
 				);
-				MARKETING_VERSION = 0.1.0;
+				MARKETING_VERSION = 0.2.0;
 				PRODUCT_BUNDLE_IDENTIFIER = com.martiyanov.lmon;
 				PRODUCT_NAME = lmon;
 				SDKROOT = macosx;
