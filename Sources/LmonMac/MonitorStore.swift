@@ -281,16 +281,23 @@ final class MonitorStore: ObservableObject {
             NSWorkspace.shared.open(URL(string: "https://github.com/martiyanov/lmon#install")!)
             return
         }
+        guard let executable = Self.findLmon() else {
+            NSWorkspace.shared.open(URL(string: "https://github.com/martiyanov/lmon#install")!)
+            return
+        }
         let fm = FileManager.default
         let support = fm.urls(for: .applicationSupportDirectory, in: .userDomainMask)[0]
             .appendingPathComponent("lmon-mac", isDirectory: true)
         try? fm.createDirectory(at: support, withIntermediateDirectories: true)
         let script = support.appendingPathComponent("lmon.command")
-        if !fm.fileExists(atPath: script.path) {
-            let body = "#!/bin/zsh\nexec /usr/bin/env lmon\n"
-            try? body.write(to: script, atomically: true, encoding: .utf8)
-            try? fm.setAttributes([.posixPermissions: 0o755], ofItemAtPath: script.path)
-        }
+        // Use the bundled helper, not lmon from PATH: the app is self-contained.
+        // The App Store helper runs sandboxed, so avoid reading the real config path.
+        let quoted = "'" + executable.path.replacingOccurrences(of: "'", with: "'\\''") + "'"
+        let sandboxed = ProcessInfo.processInfo.environment["APP_SANDBOX_CONTAINER_ID"] != nil
+        let args = sandboxed ? " --no-config" : ""
+        let body = "#!/bin/zsh\nexec \(quoted)\(args)\n"
+        try? body.write(to: script, atomically: true, encoding: .utf8)
+        try? fm.setAttributes([.posixPermissions: 0o755], ofItemAtPath: script.path)
         NSWorkspace.shared.open(script)
     }
 }

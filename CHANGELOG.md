@@ -13,7 +13,8 @@ Calm/attention redesign from the Omarchy lmon plugin v1.6.1, plus App Store revi
 - bundled lmon updated from 1.57.3 to **1.57.4**;
 - App Store defaults: `items = CMNU`, `cols = NGCLMUS` (no C°; I/O wait is Linux-only); non-sandbox: `CMNTU` / `NGCLMTUS`;
 - **Mac App Store:** 0.1.0 (1) was rejected by an automated entitlement check for `com.apple.security.network.server` on the main app. Main app is now App Sandbox only; the nested helper keeps sandbox + network.client + network.server for ICMP echo replies from `/sbin/ping` (no listening socket). Explanation sent to App Review and added to Notes.
-- **Mac App Store:** build 0.2.0 (3) submitted 24 Dec 2026 10:45; status Waiting for Review. App Store description, promotional text and 1440×900 screenshot updated; screenshot uses the App Store configuration (no C°, 30 samples). GPT design review final verdict: GO.
+- **Open lmon…** now launches the **bundled** helper (`Contents/Resources/lmon` / App Store nested helper), not `lmon` from PATH; the `.command` file is rewritten on every use, and the sandbox build passes `--no-config`. The TUI now works without a separate lmon install.
+- **Mac App Store:** build 0.2.0 (4) submitted 24 Dec 2026 at 10:55 AM (submission `b3c7de32-3212-4896-8ecb-d6599e1c9c93`); status Waiting for Review. Build 3 was withdrawn to ship the bundled-TUI fix. App Store description, promotional text and 1440×900 screenshot updated; screenshot uses the App Store configuration (no C°, 30 samples). GPT design review final verdict: GO.
 
 ## 0.1.0 — 2026-12-23
 

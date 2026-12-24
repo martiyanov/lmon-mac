@@ -4,7 +4,7 @@ A minimal macOS menu-bar companion for [lmon](https://github.com/martiyanov/lmon
 
 It reads `lmon --once --json` and shows quiet, five-segment gauges in the menu bar. Hover for one tooltip with every displayed indicator; click for the system pulse popup with recent history, a plain-language verdict and attention cards.
 
-**Status: v0.2.0 (build 3) is Waiting for Review in the Mac App Store** (submitted 24 Dec 2026; App Store ID 6851254412). The public GitHub release is still v0.1.0; the 0.2.0 GitHub release has not been cut yet. Tested on macOS 27.3 (arm64) with Swift 6.4.4. Deployment target is macOS 14. Universal arm64 + x86_64.
+**Status: v0.2.0 (build 4) is Waiting for Review in the Mac App Store** (submitted 24 Dec 2026; App Store ID 6851254412). The public GitHub release is still v0.1.0; the 0.2.0 GitHub release has not been cut yet. Tested on macOS 27.3 (arm64) with Swift 6.4.4. Deployment target is macOS 14. Universal arm64 + x86_64.
 
 ![lmon menu-bar popup](docs/popup.png)
 
@@ -46,7 +46,7 @@ The public GitHub release is still v0.1.0: download `lmon-0.1.0-macOS-universal.
 
 The GitHub v0.1.0 build is **ad-hoc signed and not notarised**. On first launch Gatekeeper may block it: right-click `lmon.app` → **Open** → **Open** (on newer macOS: System Settings → Privacy & Security → **Open Anyway**). Do not disable Gatekeeper globally.
 
-The Mac App Store version **0.2.0 (3)** was submitted for review on 24 Dec 2026 and is **Waiting for Review**. The earlier 0.1.0 (1) submission was rejected by an automated entitlement check (`com.apple.security.network.server` on the main app). The main app is now App Sandbox only; the nested helper keeps `network.client` + `network.server` for ICMP echo replies from `/sbin/ping` (no listening sockets). Details and the review reply are in [AppStore/README.md](AppStore/README.md).
+The Mac App Store version **0.2.0 (4)** was submitted for review on 24 Dec 2026 and is **Waiting for Review**. The earlier 0.1.0 (1) submission was rejected by an automated entitlement check (`com.apple.security.network.server` on the main app). The main app is now App Sandbox only; the nested helper keeps `network.client` + `network.server` for ICMP echo replies from `/sbin/ping` (no listening sockets). Details and the review reply are in [AppStore/README.md](AppStore/README.md).
 
 ## Build and run
 
@@ -74,7 +74,7 @@ The design was reviewed independently by GPT (Codex CLI, `gpt-5.6-sol`, reasonin
 ## Known limits / next steps
 
 - the public GitHub release is still v0.1.0 (ad-hoc signed, not notarised); the 0.2.0 GitHub release is not cut yet;
-- Mac App Store 0.2.0 (3) is Waiting for Review (submitted 24 Dec 2026); the App Store build runs sandboxed and omits C° (and Linux-only I/O wait) by default;
+- Mac App Store 0.2.0 (4) is Waiting for Review (submitted 24 Dec 2026); the App Store build runs sandboxed and omits C° (and Linux-only I/O wait) by default;
 - only Esc and mouse are wired in the popup; keyboard row navigation is not implemented;
 - one display's menu bar only; multi-display and menu-bar overflow behaviour are untested;
 - next: a second screenshot showing the real menu-bar gauges and tooltip, and a 0.2.0 GitHub release after App Review.
